@@ -1,3 +1,4 @@
+/*
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -16,7 +17,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Let's do this</h1>
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
           </p>
@@ -116,6 +117,24 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
+  )
+}
+*/
+
+import './App.css';
+import { mockRide } from './data/mockRide';
+
+function App() {
+
+  return (
+    <main>
+      <h1>Cycling Context Engine</h1>
+      <p>Speed</p>
+      <h2>{mockRide.speedKph} kph</h2>
+      <h2>{mockRide.powerWatts} watts</h2>
+      <h2>{mockRide.heartRateBpm} bpm</h2>
+      <h2>{mockRide.cadenceRpm} rpm</h2>
+    </main>
   )
 }
 
