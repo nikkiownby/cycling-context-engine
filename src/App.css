@@ -1,3 +1,4 @@
+/*
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -181,4 +182,39 @@
     right: 0;
     border-right-color: var(--border);
   }
+}
+*/
+
+/* adding styles */
+h1, p {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+section {
+  background-color: darkolivegreen;
+  border-radius: 30px;
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+}
+
+.metric-card {
+  background-color: lightgreen;
+  color: olive;
+  border-radius: 30px;
+  border-color: white;
+  border-width: 2px;
+  padding: 0px;
+  margin: 12px;
+  text-align: center;
+  line-height: 2px;
+}
+
+.metric-card h2 {
+  font-size: 40px;
+  margin: 8px 0;
+}
+
+.metric-value {
+  font-size: 50px;
+  font-weight: 600;
 }
