@@ -124,6 +124,7 @@ function App() {
 import './App.css';
 // import { mockRide } from './data/mockRide';
 import MetricCard from './components/MetricCard';
+import SegmentNotification from './components/SegmentNotification';
 
 // static ride metrics
 const rideData = [
@@ -138,8 +139,6 @@ const upcomingSegment = {
   name: 'Hamburg Trail Climb',
   distanceToStartMeters: 250,
 };
-
-const shouldShowSegment = upcomingSegment.distanceToStartMeters <= 500;
 
 function App() {
   const rideList = rideData.map(metric =>
@@ -156,6 +155,12 @@ function App() {
     <main>
       <h1>Cycling Context Engine</h1>
       <section>{rideList}</section>
+      <section>
+        <SegmentNotification
+          name={upcomingSegment.name}
+          distanceToStartMeters={upcomingSegment.distanceToStartMeters}
+          />
+      </section>
     </main>
   )
 }
