@@ -24,3 +24,7 @@ A context-aware cycling information system that delivers the right information a
 - Navigation: upcoming turns, trail junctions, route deviations, directional cues
 - Safety: hazards
 - Social interaction: communication with other riders, location of other riders
+
+## Ideas for the Future
+
+- Segment awareness: virtual rider that would get the segment

@@ -1,4 +1,4 @@
-import type { RideMetrics } from '../types/ride';
+import type { RideMetrics } from '../types/metric';
 
 export const mockRide: RideMetrics = {
     speedKph: 29.6,
